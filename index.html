@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="src/styles/index.css">
+    <script src="dist/script.js" type="module"></script>
+</head>
+<body>
+    <div class="todo" data-js-todo>
+        <h1 class="todo__title">To Do List</h1>
+        <form class="todo__form" data-js-todo-new-task-form>
+            <div class="todo__field field">
+                <label for="new-task" class="field__label" >New task title</label>
+                <input id="new-task" class="field__input" placeholder=" " autocomplete="off" data-js-todo-new-task-input>
+            </div>
+            <button class="button" type="submit">Add</button>
+        </form>
+        <form class="todo__form" data-js-todo-search-task-form>
+            <div class="todo__field field">
+                <label for="search-task" class="field__label">Search task</label>
+                <input id="search-task" class="field__input" placeholder=" " autocomplete="off" type="search" data-js-todo-search-task-input>
+            </div>
+            <a class="search-icon" type="submit">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15 15L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </a>
+        </form>
+        <div class="todo__info">
+            <div class="todo__total-tasks">
+                Total tasks: <span data-js-todo-total-tasks>0</span>
+            </div>
+            <button class="todo__delete-all-button" type="button" data-js-todo-delete-all-button>Delete All</button>
+        </div>
+        <ul class="todo__list" data-js-todo-list>
+        </ul>
+        <div class="todo__empty-message" data-js-todo-empty-message></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+    "name": "todo-list-typescript",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch --preserveWatchOutput",
+        "start": "python3 -m http.server 5173"
+    },
+    "devDependencies": {
+        "typescript": "^6.0.3"
+    }
+}

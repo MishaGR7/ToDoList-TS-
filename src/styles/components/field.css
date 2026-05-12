@@ -1,0 +1,48 @@
+.field {
+    position: relative;
+}
+
+.field:focus-within .field__label,
+.field:has(.field__input:not(:placeholder-shown)) .field__label {
+    scale: 0.9;
+    translate: -1.25em -2.1em;
+    transition-duration: 0.5s;
+    color: var(--color-black);
+}
+.field__label {
+    position: absolute;
+    top: 20%;
+    left: 17px;
+    color: var(--color-grey-3);
+}
+
+.field__input {
+    --fieldInputPaddingX: 16px;
+    --fieldSearchIconSize: 16px;
+
+    width: 100%;
+    height: var(--input-height);
+    background-color: transparent;
+    border: var(--border);
+    border-radius: var(--border-radius);
+
+    &[type="search"] {
+        &:placeholder-shown {
+            padding-right: calc(var(--fieldInputPaddingX) * 2 + var(--fieldSearchIconSize));
+        }
+    }
+}
+
+.field__input::hover, .field__input:focus {
+    color: var(--color-dark-2);
+}
+
+.field__input:focus {
+    background-color: var(--color-grey-1);
+    outline: none;
+}
+
+.search-icon {
+    margin-top: 8px;
+    margin-right: 16px;
+}

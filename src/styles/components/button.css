@@ -1,0 +1,21 @@
+.button {
+    margin: 3px;
+    display: inline-flex;
+    align-items: center;
+    height: var(--input-height);
+    padding: 12px;
+    color: var(--color-grey-1);
+    background-color: var(--color-dark-2);
+    border: 1px solid var(--color-dark-2);
+    border-radius: var(--border-radius);
+}
+
+.button:hover {
+    color: var(--color-dark-2);
+    background-color: transparent;
+    transition-duration: 0.5s;
+}
+
+.button:active {
+    scale: 1.05;
+}
